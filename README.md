@@ -30,4 +30,4 @@ Current focus:
 ## Goals
 - Build a production-ready backend system
 - Apply SOLID principles and clean code practices
-- Simulate real-world development processes (Agile/Scrum, documentation, testing
+- Simulate real-world development processes (Agile/Scrum, documentation, testing)
